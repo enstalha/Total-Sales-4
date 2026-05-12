@@ -1,0 +1,497 @@
+/* style.css - TotalSales main stylesheet */
+/* written for the Internet-Based Programming project */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---- HEADER ---- */
+.site-header {
+    background-color: #3a7bd5;
+    padding: 12px 20px;
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #dce9ff;
+    text-decoration: none;
+    margin-left: 16px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ---- MAIN CONTENT ---- */
+.main-content {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    flex: 1;
+    width: 100%;
+}
+
+/* ---- HOMEPAGE ---- */
+.home-hero {
+    background-color: #3a7bd5;
+    color: #fff;
+    padding: 50px 30px;
+    border-radius: 4px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.home-hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero-sub {
+    font-size: 16px;
+    color: #cde0ff;
+    margin-bottom: 24px;
+}
+
+.hero-links a {
+    margin: 0 8px;
+}
+
+.home-features {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    flex: 1;
+    min-width: 220px;
+    background: #fff;
+    border: 1px solid #d0d8e4;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.feature-box h3 {
+    margin-bottom: 8px;
+    color: #3a7bd5;
+}
+
+/* ---- FORMS ---- */
+.form-page {
+    background: #fff;
+    border: 1px solid #d0d8e4;
+    border-radius: 4px;
+    padding: 30px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.form-page h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    font-size: 14px;
+    font-family: Tahoma, Verdana, sans-serif;
+    background: #fafafa;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* ---- BUTTONS ---- */
+.btn {
+    display: inline-block;
+    background-color: #3a7bd5;
+    color: #fff;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+.btn:hover {
+    background-color: #2f68bb;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-danger {
+    background-color: #c0392b;
+}
+
+.btn-danger:hover {
+    background-color: #a33;
+}
+
+/* ---- MESSAGES ---- */
+.msg {
+    padding: 10px 14px;
+    border-radius: 3px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.msg.error {
+    background-color: #fde8e8;
+    color: #c0392b;
+    border: 1px solid #f5c6cb;
+}
+
+.msg.success {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c3e6cb;
+}
+
+/* ---- ITEM GRID ---- */
+.item-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.item-card {
+    background: #fff;
+    border: 1px solid #d0d8e4;
+    border-radius: 4px;
+    padding: 18px;
+    width: 240px;
+}
+
+.item-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 3px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.item-card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.item-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #3a7bd5;
+    margin: 10px 0;
+}
+
+/* ---- TABLES ---- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 14px;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #d0d8e4;
+    padding: 9px 12px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #e8f0f5;
+    color: #333;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* ---- DETAIL PAGE ---- */
+.detail-page h2 {
+    margin-bottom: 16px;
+}
+
+.detail-table {
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 14px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.detail-table th,
+.detail-table td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+}
+
+.detail-table th {
+    background: #e8f0f5;
+    width: 130px;
+}
+
+.item-description {
+    margin: 20px 0;
+}
+
+.item-description h4 {
+    margin-bottom: 8px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #3a7bd5;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* ---- PAGE SECTION ---- */
+.page-section {
+    background: #fff;
+    border: 1px solid #d0d8e4;
+    border-radius: 4px;
+    padding: 24px;
+}
+
+.page-section h2 {
+    margin-bottom: 20px;
+}
+
+/* ---- FEEDBACK MSG (AJAX) ---- */
+.feedback-msg {
+    font-size: 12px;
+    margin-top: 3px;
+    display: block;
+}
+
+.feedback-msg.taken {
+    color: #c0392b;
+}
+
+.feedback-msg.ok {
+    color: #2e7d32;
+}
+
+/* ---- MESSAGES (comment section) ---- */
+.message-item {
+    border-top: 1px solid #e0e6f0;
+    padding: 10px 0;
+}
+
+.msg-author {
+    font-weight: bold;
+    font-size: 13px;
+    color: #3a7bd5;
+}
+
+.msg-date {
+    font-size: 12px;
+    color: #999;
+    margin-left: 8px;
+}
+
+.msg-text {
+    margin-top: 4px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* ---- FOOTER ---- */
+.site-footer {
+    background-color: #3a7bd5;
+    color: #cde0ff;
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+/* ---- SECTION HELPERS (used by Hot Items / Ending Soon sections) ---- */
+.section-sub {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid #d0d8e4;
+    margin: 24px 0;
+}
+
+/* Hot Items badge */
+.badge-hot {
+    display: inline-block;
+    background: #e74c3c;
+    color: #fff;
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+}
+
+.item-card--hot {
+    border-color: #e74c3c;
+}
+
+/* Ending Soon badge */
+.badge-urgent {
+    display: inline-block;
+    background: #e67e22;
+    color: #fff;
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+}
+
+.item-card--urgent {
+    border-color: #e67e22;
+}
+
+/* ---- PROFILE CARD ---- */
+.profile-card {
+    background: #fff;
+    border: 1px solid #d0d8e4;
+    border-radius: 4px;
+    padding: 24px;
+    max-width: 480px;
+}
+
+.profile-username {
+    font-size: 26px;
+    color: #3a7bd5;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.profile-rating {
+    margin: 14px 0;
+    font-size: 14px;
+}
+
+.profile-links {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* ---- LEADERBOARD section headings ---- */
+.ending-soon-section h3,
+.hot-items-section h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* ---- HEART / WISHLIST BUTTON ---- */
+.btn-heart {
+    background: none;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 7px 10px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #c0392b;
+    text-decoration: none;
+    line-height: 1;
+    display: inline-block;
+}
+
+.btn-heart:hover {
+    background-color: #fdecea;
+    border-color: #c0392b;
+}
+
+.btn-heart--large {
+    font-size: 18px;
+    padding: 8px 14px;
+}
+
+/* ---- CARD ACTIONS ROW ---- */
+.card-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+/* ---- DETAIL PAGE TITLE ROW ---- */
+.detail-title-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.detail-title-row h2 {
+    margin: 0;
+}
